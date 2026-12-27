@@ -1,5 +1,8 @@
 # Day 02 — Unsupervised Anomaly Detection Engine
 
+![Screenshot](media/screenshot-1.png)
+
+
 A Streamlit application that flags unusual observations in tabular datasets using Isolation Forest and DBSCAN.
 
 ## Features
